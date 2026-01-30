@@ -1,0 +1,35 @@
+.navbar {
+    background-color: rgba(26, 26, 26, 0.95);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  }
+  
+  .navbar-brand a {
+    color: var(--accent-color);
+    font-size: 1.6rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+  }
+  
+  .navbar-links {
+    display: flex;
+    gap: 1.5rem;
+  }
+  
+  .nav-link {
+    color: var(--text-main);
+    font-weight: 500;
+    transition: color 0.2s, transform 0.2s;
+  }
+  
+  .nav-link:hover {
+    color: var(--accent-color);
+    transform: translateY(-2px);
+  }
